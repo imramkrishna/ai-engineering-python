@@ -7,7 +7,11 @@ authors = [
     { name = "Ram Krishna Yadav", email = "itsramky234@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
 pulse = "pulse:main"
