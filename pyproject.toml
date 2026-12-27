@@ -1,0 +1,20 @@
+[project]
+name = "ai-engineering-python"
+version = "0.1.0"
+description = "Companion code for AI Engineering with Python"
+readme = "README.md"
+authors = [
+    { name = "Ram Krishna Yadav", email = "itsramky234@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+pulse = "pulse:main"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "pulse"
